@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `tranche` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # tranche
 
 **Client-controlled page sizes clamped to a safe bound — unbounded resource use proven blocked both ways in CI.**
